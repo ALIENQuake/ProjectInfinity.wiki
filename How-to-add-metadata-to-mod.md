@@ -1,3 +1,8 @@
+
+1. **File encoding:** preferred UTF8 no BOM, it can be ANSI
+1. **File format:** INI as a first prefference and HJSON/JSON5/JSON (JSON doesn't' allow comments) for more advanced modders who understand benefits of such modern format.  
+1. **Filename:** same as tp2 name: MyMod.tp2 => 'MyMod'.ini/HJSON/JSON5/JSON.  
+1. **File content:** every line is optional, you can even put one Key=value pair with only mod full name:    
 ```ini
 [Mod]
 # Full name of the mod, without version number
@@ -26,3 +31,6 @@ Download = https://github.com/YouAccountName/ModExample-OptionalFeatures
 # - hosting site don't require user interaction or captcha ( every popular hosting site like googledrive require manual user interaction )
 # - hosting site don't advertise any kind of adware/crapware etc
 ```
+
+1. Example for Tweaks Anthology:
+![](https://i.imgur.com/GmUobWY.png)
