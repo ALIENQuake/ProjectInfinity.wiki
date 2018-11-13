@@ -33,4 +33,4 @@ Download = https://github.com/YouAccountName/ModExample-OptionalFeatures
 # - hosting site don't advertise any kind of adware/crapware etc
 ```
 Example presentation for Tweaks Anthology:
-![](https://i.imgur.com/GmUobWY.png)
+![](https://i.imgur.com/59s11Fa.png)
