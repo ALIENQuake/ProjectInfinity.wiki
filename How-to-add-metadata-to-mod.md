@@ -31,5 +31,5 @@ Download = https://github.com/YouAccountName/ModExample-OptionalFeatures
 # - hosting site don't require user interaction or captcha ( every popular hosting site like googledrive require manual user interaction )
 # - hosting site don't advertise any kind of adware/crapware etc
 ```
-1. Example presentation for Tweaks Anthology:
+Example presentation for Tweaks Anthology:
 ![](https://i.imgur.com/GmUobWY.png)
