@@ -1,4 +1,4 @@
-```
+```ini
 [Mod]
 # Full name of the mod, without version number
 Name = Mod Example - Optional Features
@@ -13,7 +13,7 @@ Description = This mod is a guide how to use optional 'Project Infinity' feature
 HomePage = http://www.example.com
 
 # Link to dedicated forum thread or forum itself
-Forum = http://www.example.com/forums/index.php?showtopic=0
+Forum = http://www.example.com/forums/categories/...
 
 # Direct download link for the mod, preferred hosting site is github.com and if you use it, you can simply put a repository url
 Download = https://github.com/YouAccountName/ModExample-OptionalFeatures
