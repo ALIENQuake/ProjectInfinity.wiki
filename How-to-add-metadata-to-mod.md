@@ -1,3 +1,4 @@
+```
 [Mod]
 # Full name of the mod, without version number
 Name = Mod Example - Optional Features
@@ -24,3 +25,4 @@ Download = https://github.com/YouAccountName/ModExample-OptionalFeatures
 # - links do not expire after 30 or more days without download ( every popular hosting site like googledrive, speeedyshare, mediafire etc )
 # - hosting site don't require user interaction or captcha ( every popular hosting site like googledrive require manual user interaction )
 # - hosting site don't advertise any kind of adware/crapware etc
+```
