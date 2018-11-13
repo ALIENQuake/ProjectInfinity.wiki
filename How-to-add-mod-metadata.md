@@ -1,8 +1,9 @@
 
 1. **File encoding:** preferred UTF8 no BOM, it can be ANSI
 1. **File format:** INI as a first prefference and HJSON/JSON5/JSON (JSON doesn't' allow comments) for more advanced modders who understand benefits of such modern format.  
-1. **Filename:** same as tp2 name: MyMod.tp2 => 'MyMod'.ini/HJSON/JSON5/JSON.  
-1. **File content:** every line is optional, you can even put one Key=value pair with only mod full name:    
+1. **Filename:** match tp2 name: MyMod.tp2 => 'MyMod'.ini/HJSON/JSON5/JSON.  
+1. **File location:** the same folder as tp2 file location
+1. **File content:** every Key=value pair is optional:    
 ```ini
 [Mod]
 # Full name of the mod, without version number
