@@ -24,8 +24,8 @@ Forum = http://www.example.com/forums/categories/...
 # Direct download link for the mod, preferred hosting site is github.com and if you use it, you can simply put a repository url
 Download = https://github.com/YouAccountName/ModExample-OptionalFeatures
 
-# Other hosting sites limitations:
-# - forum attachments won't work because the download links will be changed when you update mod package
+# Requirements for other hosting sites:
+# - forum attachments won't work because the download links will be changed when you update mod package, don't use them
 # - mod package should be downloaded using 'wget' commandline tool: wget.exe --no-check-certificate 'link'
 # - it's possible to preform file size check using 'wget' commandline tool: wget.exe --no-check-certificate --spider 'link'
 # - links do not expire after 30 or more days without download ( every popular hosting site like googledrive, speeedyshare, mediafire etc )
