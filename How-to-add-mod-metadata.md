@@ -1,5 +1,5 @@
 
-1. **File encoding:** preferred UTF8 no BOM, it can be ANSI
+1. **File encoding:** preferred UTF8 no BOM for Unicode strings, it can be ANSI for English
 1. **File format:** INI as a first preference and HJSON/JSON5/JSON (JSON doesn't allow comments) for more advanced modders who understand benefits of such modern format.  
 1. **Filename:** match tp2 name: MyMod.tp2 => 'MyMod'.ini/HJSON/JSON5/JSON.  
 1. **File location:** the same folder as tp2 file location
