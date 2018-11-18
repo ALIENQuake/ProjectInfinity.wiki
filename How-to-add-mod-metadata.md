@@ -15,22 +15,22 @@ Author = AL|EN
 # Short description of the mod, main goals, features etc
 Description = This mod is a guide how to use optional 'Project Infinity' features.
 
-# # Web address of HomePage
+# # Web address of mod HomePage
 HomePage = http://www.example.com
 
-#  Web address of dedicated forum or forum thread 
+#  Web address of mod dedicated forum or forum thread 
 Forum = http://www.example.com/forums/categories/...
 
 # if you use Github.com (preferred hosting site), please use simple github.com/AccountOrOrgName/RepositoryName.   
-If you use other hosting sites, please check requirements and put direct download link.
+# If you use other hosting sites, please check requirements and put direct download link.
 Download = https://github.com/AccountOrOrgName/ModExample-OptionalFeatures
 
 # Requirements for other hosting sites:
-# - forum attachments won't work because the download links will be changed when you update mod package, don't use them
+# - forum attachments won't work because the download links will be changed when you update mod package
 # - mod package should be downloaded using 'wget' commandline tool: wget.exe --no-check-certificate 'link'
 # - it's possible to preform file size check using 'wget' commandline tool: wget.exe --no-check-certificate --spider 'link'
-# - links do not expire after 30 or more days without download ( every popular hosting site like googledrive, speeedyshare, mediafire etc )
-# - hosting site don't require user interaction or captcha ( every popular hosting site like googledrive require manual user interaction )
+# - links do not expire after 30 or more days without download ( speeedyshare, mediafire etc has forced expiration dates)
+# - hosting site won't require user interaction or captcha ( googledrive, mediafire etc require user interaction)
 # - hosting site don't advertise any kind of adware/crapware etc
 ```
 Example presentation for Tweaks Anthology:
