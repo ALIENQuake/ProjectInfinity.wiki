@@ -21,7 +21,8 @@ HomePage = http://www.example.com
 #  Web address of dedicated forum or forum thread 
 Forum = http://www.example.com/forums/categories/...
 
-# if you use Github.com (preferred hosting site), please use simple github.com/AccountOrOrgName/RepositoryName. If you use other hosting sites, please check requirements and put direct download link.
+# if you use Github.com (preferred hosting site), please use simple github.com/AccountOrOrgName/RepositoryName.  
+If you use other hosting sites, please check requirements and put direct download link.
 Download = https://github.com/AccountOrOrgName/ModExample-OptionalFeatures
 
 # Requirements for other hosting sites:
