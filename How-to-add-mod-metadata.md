@@ -3,7 +3,7 @@
 1. **File format:** ini as a first detection and then JSONC/HJSON/JSON5/JSON (JSON doesn't allow comments) for more advanced modders who understand benefits of such modern formats  
 1. **Filename:** match tp2 name: MyMod.tp2 => MyMod.ini (.jsonc/.hjson/.json5/.json)  
 1. **File location:** the same folder where .tp2 file is present  
-1. **File content:** every Key=value pair is optional:    
+1. **File content:** see below, every Key=value pair is optional:    
 ```ini
 #ini section header is required to avoid false detection
 [Mod]
