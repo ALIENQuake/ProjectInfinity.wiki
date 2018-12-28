@@ -5,7 +5,7 @@
 1. **File location:** the same folder as .tp2 file location
 1. **File content:** every Key=value pair is optional:    
 ```ini
-[Mod]
+[Mod] #[Mod] header is required to avoid false detection
 # Full name of the mod, without version number
 Name = Mod Example - Optional Features
 
