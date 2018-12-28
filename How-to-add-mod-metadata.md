@@ -1,7 +1,7 @@
 
 1. **File encoding:** preferred UTF8 (without BOM) for Unicode strings, it can be ANSI for English
-1. **File format:** ini as a first detection and then JSONC/HJSON/JSON5/JSON (JSON doesn't allow comments) for more advanced modders who understand benefits of such modern formats.  
-1. **Filename:** match tp2 name: MyMod.tp2 => 'MyMod'.ini/JSONC/HJSON/JSON5/JSON.  
+1. **File format:** ini as a first detection and then JSONC/HJSON/JSON5/JSON (JSON doesn't allow comments) for more advanced modders who understand benefits of such modern formats  
+1. **Filename:** match tp2 name: MyMod.tp2 => 'MyMod'.ini/.jsonc/.hjson/.json5/.json  
 1. **File location:** the same folder as tp2 file location
 1. **File content:** every Key=value pair is optional:    
 ```ini
@@ -21,7 +21,7 @@ HomePage = http://www.example.com
 #  Web address of mod dedicated forum or forum thread 
 Forum = http://www.example.com/forums/categories/...
 
-# if you use Github.com (preferred hosting site), please use simple github.com/AccountOrOrgName/RepositoryName.   
+# if you use Github.com (preferred hosting site), simply use github.com/AccountOrOrgName/RepositoryName.   
 # If you use other hosting sites, please check requirements and put direct download link.
 Download = https://github.com/AccountOrOrgName/ModExample-OptionalFeatures
 
