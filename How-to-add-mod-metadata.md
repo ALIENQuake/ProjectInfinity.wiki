@@ -7,6 +7,7 @@
 ```ini
 #ini section header is required to avoid false detection
 [Mod]
+
 # Full name of the mod, without version number
 Name = Mod Example - Optional Features
 
