@@ -28,7 +28,7 @@ Forum = http://www.example.com/forums/categories/...
 Download = https://github.com/AccountOrOrgName/ModExample-OptionalFeatures
 
 # Requirements for other hosting sites:
-# - forum attachments won't work because the download links will be changed when you update mod package
+# - forum attachments won't work because the download links will be changed every time when you update mod package
 # - mod package should be downloaded using 'wget' commandline tool: wget.exe --no-check-certificate 'link'
 # - it's possible to preform file size check using 'wget' commandline tool: wget.exe --no-check-certificate --spider 'link'
 # - links do not expire after 30 or more days without download ( speeedyshare, mediafire etc has forced expiration dates)
