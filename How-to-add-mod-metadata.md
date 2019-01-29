@@ -6,7 +6,7 @@
 1. **File content:** see below, every key=value pair is optional, key names are case insensitive:    
 ```ini
 #ini section header is required to avoid false detection
-[Mod]
+[Metadata]
 
 # Full name of the mod, without version number
 Name = Mod Example - Optional Features
