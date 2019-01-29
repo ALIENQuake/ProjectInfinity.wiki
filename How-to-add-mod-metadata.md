@@ -1,11 +1,12 @@
-
-1. **File encoding:** preferred UTF8 (without BOM) for Unicode strings, it can be ANSI for English
-1. **File format:** ini as a first detection and then HJSON/JSON5/JSONC/JSON (JSON doesn't allow comments) for more advanced modders who understand benefits of such file formats  
-1. **Filename:** match tp2 name: MyMod.tp2 => MyMod.ini (.hjson/.json5/.jsonc/.json)  
-1. **File location:** the same folder where .tp2 file is present  
-1. **File content:** see below, every key=value pair is optional, key names are case insensitive:    
+Example of proper metadata file:  
 ```ini
-#ini section header is required to avoid false detection
+# File encoding: preferred UTF8 (no BOM) if unicode characters are present, it can be ANSI for English-only
+# File format: ini as default and then HJSON/JSON5/JSONC/JSON (JSON doesn't allow comments) for advanced modders who want to use benefits of those file formats  
+# Filename: it must be the same as tp2 name: MyMod.tp2 => MyMod.ini (.hjson/.json5/.jsonc/.json)  
+# File location: the same folder where .tp2 file is present  
+# File content: every key=value pair is optional, key names are case insensitive  
+
+# ini section header is required to avoid false detection
 [Metadata]
 
 # Full name of the mod, without version number
