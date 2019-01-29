@@ -1,7 +1,7 @@
 
 1. **File encoding:** preferred UTF8 (without BOM) for Unicode strings, it can be ANSI for English
-1. **File format:** ini as a first detection and then JSONC/HJSON/JSON5/JSON (JSON doesn't allow comments) for more advanced modders who understand benefits of such file formats  
-1. **Filename:** match tp2 name: MyMod.tp2 => MyMod.ini (.jsonc/.hjson/.json5/.json)  
+1. **File format:** ini as a first detection and then HJSON/JSON5/JSONC/JSON (JSON doesn't allow comments) for more advanced modders who understand benefits of such file formats  
+1. **Filename:** match tp2 name: MyMod.tp2 => MyMod.ini (.hjson/.json5/.jsonc/.json)  
 1. **File location:** the same folder where .tp2 file is present  
 1. **File content:** see below, every key=value pair is optional, key names are case insensitive:    
 ```ini
