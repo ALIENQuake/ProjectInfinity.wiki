@@ -17,14 +17,14 @@ Author = AL|EN
 # Short description of the mod, main goals, features etc
 Description = This mod is a guide how to use optional 'Project Infinity' features.
 
-# # Web address of mod HomePage
-HomePage = http://www.example.com
+# Web address of mod Homepage
+Homepage = http://www.example.com
 
 #  Web address of mod dedicated forum or forum thread 
 Forum = http://www.example.com/forums/categories/...
 
-# if you use Github.com (preferred hosting site), simply use github.com/AccountOrOrgName/RepositoryName.   
-# If you use other hosting sites, please check requirements and put direct download link.
+# if you use Github.com (preferred hosting site), simply use github.com/AccountOrOrgName/RepositoryName    
+# If you use other hosting sites, please check requirements and put direct download link  
 Download = https://github.com/AccountOrOrgName/ModExample-OptionalFeatures
 
 # Requirements for other hosting sites:
