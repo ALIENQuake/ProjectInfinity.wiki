@@ -1,9 +1,6 @@
 1. create `<tp2filename`>.ini inside the same folder where .tp2 file is present
 1. copy and paste everything below then edit accordingly
 
-Real mod examples:  
-https://github.com/Gibberlings3/Anishai/blob/master/anishai/anishai.ini  
-
 ```ini
 # File encoding: preferred UTF8 (no BOM) if unicode characters are present, it can be ANSI for English-only
 # File format: ini as default and then HJSON/JSON5/JSONC/JSON (JSON doesn't allow comments) for advanced modders who want to use benefits of those file formats  
@@ -43,3 +40,6 @@ Download = https://github.com/AccountOrOrgName/ModExample-OptionalFeatures
 ```
 Example presentation for Tweaks Anthology:
 ![](https://i.imgur.com/59s11Fa.png)
+
+Real mod examples:  
+https://github.com/Gibberlings3/Anishai/blob/master/anishai/anishai.ini  
