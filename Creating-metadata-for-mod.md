@@ -1,3 +1,4 @@
+How to add metadata for mod:  
 1. create `<tp2filename`>.ini inside the same folder where .tp2 file is present
 1. copy and paste everything below then edit accordingly
 
