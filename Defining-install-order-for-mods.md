@@ -1,8 +1,10 @@
-Sorting Order feature:  
+1. Copy & paste lines of install sequence after you clicked "Set-InstallationSequence"
+
+1. Sorting Order feature:  
 First of all, it's not 'install order' in the sense of 'weidu.log'. This feature will only sort all mods and components which was already selected by user. It doesn't add any mods/components to installation sequence. I suggest to use Excel-like application in order to create sorting order file.
 
 Example user case:  
-Suppose that you selected two mods: Sir Ajantis NPC for BGII and Ascension, "Project Infinity" will generate installation sequence which will look like this:
+Suppose that you selected two mods: Sir Ajantis NPC for BGII and Ascension, "Project Infinity" will generate installation sequence like this:
 ```
 ajantisbg2:0:Sir Ajantis NPC for BGII
 ajantisbg2:1:Install the unique BG(II):EE BAM for Ajantis Family Shield
@@ -20,7 +22,7 @@ from the documentation of those two mods, you will be aware that "Ascension" nee
 Ascension *
 ajantisbg2 *
 ```
-and if you apply such "sorting order" file using "Apply-SortingOrder" button after you selected all mods, then the lines will be sorted and outcome will be like:
+and if you apply such "sorting order" file using "Apply-SortingOrder" button after you selected all mods, then the lines will be sorted and outcome will be:
 ```
 Ascension:0:Ascension
 Ascension:1:Tougher Abazigal
@@ -43,11 +45,11 @@ Ascension 101 102
 ```
 This is how such sorting definition would work:
 
-1. Step 1: only components 0,1,2,3,4,5 of "Ascension" mod will be sorted. Even if the there is an '*' character, components 101 and 102 will be skipped because those are explicitly defined at the end of the "sorting order" file  
-1. Step 2: all components of "ajantisbg2" mod will will be sorted  
-1. Step 3: component 101 and 102 of "Ascension" will be sorted because those are explicitly defined components  
+Step 1: only components 0,1,2,3,4,5 of "Ascension" mod will be sorted. Even if the there is an '*' character, components 101 and 102 will be skipped because those are explicitly defined at the end of the "sorting order" file  
+Step 2: all components of "ajantisbg2" mod will will be sorted  
+Step 3: component 101 and 102 of "Ascension" will be sorted because those are explicitly defined components  
   
-After sorting outcome will be like:
+After sorting the outcome will be:
 ```
 Ascension:0:Ascension
 Ascension:1:Tougher Abazigal
