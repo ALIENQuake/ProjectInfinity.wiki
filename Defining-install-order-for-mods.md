@@ -1,3 +1,4 @@
+Right now you have 2 ways to define desired install order:
 1. Copy & paste lines of install sequence after you clicked "Set-InstallationSequence"
 
 1. Sorting Order feature:  
