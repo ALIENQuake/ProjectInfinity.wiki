@@ -1,7 +1,7 @@
-Prerequisites: you have data from conversion: BG1EE, BG2EE, BWP
+Prerequisites: you have converted weidu.log or BWS data
 
 Final step:  
-Open Excel and use "Import Text" feature, choose 'space' as text quantifier  
+Open Excel and use "Import Text" feature, import converted data, choose 'space' as text quantifier  
 You should now have long list of ModID ComponentNumber like this  
 ```
 |   ModID    | ComponentNumber |
