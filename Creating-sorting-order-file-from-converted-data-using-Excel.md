@@ -1,6 +1,6 @@
 Prerequisites:
-you read and got familiar with ["Sorting Order" feature](https://github.com/ALIENQuake/ProjectInfinity/wiki/Sorting-Order-feature)
-you have converted weidu.log data or converted BWS data
+* you read and got familiar with ["Sorting Order" feature](https://github.com/ALIENQuake/ProjectInfinity/wiki/Sorting-Order-feature)
+* you have converted weidu.log data or converted BWS data
 
 Final step:  
 Open Excel and use "Import Text" feature, import converted data, choose 'space' as text quantifier  
