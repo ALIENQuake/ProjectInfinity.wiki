@@ -1,6 +1,6 @@
 ### BG1EE
 1. Open this regex page: https://regexr.com/480d2
-1. Paste content of this link: https://raw.githubusercontent.com/BigWorldSetup/BigWorldSetup/master/App/Config/BG1EE/InstallOrder.ini into "Text" field
+1. Paste content of this [file](https://raw.githubusercontent.com/BigWorldSetup/BigWorldSetup/master/App/Config/BG1EE/InstallOrder.ini) into "Text" field
 1. Copy and save results from "Tools" window to temp1.txt
 1. Next, open this regex page: https://regexr.com/480el
 1. Paste previously generated content from temp1.txt into "Text" field
@@ -16,7 +16,7 @@ You should now have long list of ModID ComponentNumber like this
 | dsotscBGEE | 0               | 
 | .          | .               | 
 ```
-For each line:
+Next, for each line you should do the following:
 - if there is a single ModID with single ComponentNumber and there is no other line with the same ModID, replace ComponentNumber with *  
   
 Example:
