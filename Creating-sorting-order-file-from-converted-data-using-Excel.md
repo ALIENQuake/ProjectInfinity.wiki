@@ -75,3 +75,4 @@ Example for RR after conversion:
 | RelieveWizardSlayer | *   |    |     |    |    |    |
 | RR                  | 9   | 10 | 999 |    |    |    |
 ```
+When you are done with all rows, simply save the file as .csv using 'space' as text quantifier. Then, using PI, you can choose this file and use it by clicking "Apply-SortingOrder" after you have picked all desired mods.
