@@ -2,7 +2,7 @@ Prerequisites:
 * you read and got familiar with ["Sorting Order" feature](https://github.com/ALIENQuake/ProjectInfinity/wiki/Sorting-Order-feature)
 * you have converted weidu.log data or converted BWS data
 
-Final step:  
+Step 1:  
 Open Excel and use "Import Text" feature, import converted data, choose 'space' as text quantifier  
 You should now have long list of ModID ComponentNumber like this  
 ```
@@ -12,7 +12,7 @@ You should now have long list of ModID ComponentNumber like this
 | dsotscBGEE | 0               | 
 | .          | .               | 
 ```
-Next, for each line you should do the following:
+Step 2: for each line you should do the following:
 - if there is a single ModID with single ComponentNumber and there is no other line with the same ModID, replace ComponentNumber with *  
   
 Example for mods which have single row entry/only single component:
@@ -75,4 +75,9 @@ Example for RR after conversion:
 | RelieveWizardSlayer | *   |    |     |    |    |    |
 | RR                  | 9   | 10 | 999 |    |    |    |
 ```
-When you are done with all rows, simply save the file as .csv without header. Then, using PI, you can choose this file and use it by clicking "Apply-SortingOrder" after you have picked all desired mods.
+
+Step 3: When you are done with all rows, simply save the file as SortingOrder.csv without header. 
+Step 4: Run PI, point to SortingOrder.csv file using dedicated field
+Step 4: after you have picked all desired mods, click "Apply-SortingOrder"
+
+All mods should be now sorted according to list.
