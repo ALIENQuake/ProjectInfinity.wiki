@@ -21,7 +21,7 @@ Example:
 | DlcMerger  | 1               | DlcMerger  | *               |
 | dsotscBGEE | 0               | dsotscBGEE | *               |
 ```
-- if there are few lines with the same ModID but different components, and there is no other line with the same ModID at any row below, replace all lines which contain the same ModID with ModID *. You must make sure by searching using ModID that there aren't any other lines which contain ModID below the initial group!
+- if there are few lines with the same ModID but different components, and there is no other line with the same ModID at any row below, replace all lines which contain the same ModID with ModID *. You must make sure by searching particular ModID that there aren't any other lines with this ModID, below the initial group!
 
 Good Example for NTotSC and drizztsaga: Those two mods do not have their components anywhere else so * can be used.
 ```
