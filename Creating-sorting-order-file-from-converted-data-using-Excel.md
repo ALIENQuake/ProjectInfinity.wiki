@@ -13,7 +13,7 @@ You should now have long list of ModID ComponentNumber like this
 Next, for each line you should do the following:
 - if there is a single ModID with single ComponentNumber and there is no other line with the same ModID, replace ComponentNumber with *  
   
-Example:
+Example for mods which have single row entry/only single component:
 ```
 |           Before             |             After            |
 |------------|-----------------|------------|-----------------|
@@ -23,7 +23,7 @@ Example:
 ```
 - if there are few lines with the same ModID but different components, and there is no other line with the same ModID at any row below, replace all lines which contain the same ModID with ModID *. You must make sure by searching particular ModID that there aren't any other lines with this ModID, below the initial group!
 
-Good Example for NTotSC and drizztsaga: Those two mods do not have their components anywhere else so * can be used.
+Example for NTotSC and drizztsaga: Those two mods do not have their components anywhere else so * can be used.
 ```
 | ModID      | ComponentNumber | ModID      | ComponentNumber |
 |------------|-----------------|------------|-----------------|
