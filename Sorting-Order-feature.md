@@ -40,7 +40,7 @@ Ascension *
 ajantisbg2 *
 Ascension 101 102
 ```
-This is how such sorting definition would work:
+This is how such sorting definition will work:
 
 Step 1: only components 0,1,2,3,4,5 of "Ascension" mod will be sorted. Even if the there is an '*' character, components 101 and 102 will be skipped because those are explicitly defined at the end of the "sorting order" file  
 Step 2: all components of "ajantisbg2" mod will will be sorted  
