@@ -34,7 +34,7 @@ ajantisbg2:1:Install the unique BG(II):EE BAM for Ajantis Family Shield
 ```
 The * character means "all selected component of the mod" but remember that this feature will never add or remove mods which you didn't selected previously. Additionally, all component from mods which aren't defined inside "sorting order" file will be placed at the end of the "install sequence" for manual adjust.  
   
-You can even exclude single components and put them into other rows. Example:
+You can even exclude single component, example:
 ```
 Ascension *
 ajantisbg2 *
