@@ -1,5 +1,5 @@
 How to add metadata for mod:  
-1. Create TheNameofYouTp2File.ini (.hjson/.json5/.jsonc/.json) with "UTF8 without BOM" encoding for non-english characters (it can be ANSI for English-only), inside the same folder where .tp2 file is present.
+1. Inside the same folder where you .tp2 file is present, create a file called: TheNameofYouTp2File.ini (.hjson/.json5/.jsonc/.json), use "UTF8 without BOM" encoding for non-english characters (it can be ANSI for English-only).
 1. Copy and paste everything below then edit accordingly.
 
 ```ini
