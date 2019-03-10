@@ -51,7 +51,7 @@ Download = https://github.com/AccountOrOrgName/ModExample-OptionalFeatures
 # Requirements for unsupported sites:
 # - forum attachments won't work because the download links will be changed every time when you update mod package
 # - mod package should be downloaded using 'wget' commandline tool: wget.exe --no-check-certificate 'link'
-# - the 'wget' execution: wget.exe --no-check-certificate --spider 'link' should be able to get file size
+# - executing: wget.exe --no-check-certificate --spider 'link' should be able to get file size
 # - links do not expire after 30 or more days without download ( speeedyshare, mediafire etc has forced expiration dates)
 # - hosting site won't require user interaction or captcha ( googledrive, mediafire etc require user interaction)
 # - hosting site don't advertise any kind of adware/crapware etc
