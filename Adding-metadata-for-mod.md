@@ -47,7 +47,7 @@ Forum = http://www.example.com/forums/categories/...
 
 Download = https://github.com/AccountOrOrgName/ModExample-OptionalFeatures
 
-# If you want to use unsupported sites, no auto-update is possible, please check requirements and put direct download link
+# If you want to use unsupported sites, auto-update is not possible, please check requirements and put direct download link
 # Requirements for unsupported sites:
 # - forum attachments won't work because the download links will be changed every time when you update mod package
 # - mod package should be downloaded using 'wget' commandline tool: wget.exe --no-check-certificate 'link'
