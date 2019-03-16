@@ -1,4 +1,4 @@
-### How Delta-Updates works?
+### How Delta Updates works?
 Delta Updates will only download mod changes, not the whole mod again.  
 Because it's github-based, it offers stability and consistency. It's impossible to download partial  
 files: you either download it correctly or don't download it at all, it's how git itself works internally.  
