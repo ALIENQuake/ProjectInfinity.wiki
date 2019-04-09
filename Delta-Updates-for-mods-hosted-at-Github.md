@@ -16,4 +16,4 @@ Which update channels would be offered for players:
   for new prereleases unless there is a global option "Allow for prereleases" enabled
 
 ### How to enable:  
-Simply add mod metadata file and fill 'Download = ' keyword with the lint to you github repository: https://github.com/ALIENQuake/ProjectInfinity/wiki/Adding-metadata-for-mod
+Simply add mod metadata file and fill 'Download = ' keyword with the link to you github repository: https://github.com/ALIENQuake/ProjectInfinity/
