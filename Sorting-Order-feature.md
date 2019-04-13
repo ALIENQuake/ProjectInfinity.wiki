@@ -16,8 +16,8 @@ Ascension:102:Ascension Portraits - Balthazar by Cuv ( Alternate Design
 ```
 from the documentation of those two mods, you will be aware that "Ascension" needs to be installed before "Sir Ajantis NPC for BGII" mod. Previously, you would have to manually copy/paste/move all "Ascension" lines before "Sir Ajantis NPC for BGII" lines. In order to avoid such manual work, you can create an "SortingOrder.ini" file which contain tp2 names of the mods:
 ```
-Ascension *
-ajantisbg2 *
+Ascension * // all components of Ascension
+ajantisbg2 * // all components of Sir Ajantis NPC for BGII
 ```
 and if you apply such "sorting order" file using "Apply-SortingOrder" button after you selected all mods, then the lines will be sorted and outcome will be:
 ```
@@ -36,9 +36,9 @@ The * character means "all selected component of the mod" but remember that this
   
 You can even exclude single component, example:
 ```
-Ascension *
-ajantisbg2 *
-Ascension 101 102
+Ascension * // all components of Ascension, except explicitly defined components
+ajantisbg2 * // all components of Sir Ajantis NPC for BGII
+Ascension 101 102 // Ascension components 101 and 102
 ```
 This is how such sorting definition will work:
 
