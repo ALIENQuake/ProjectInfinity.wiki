@@ -5,5 +5,5 @@
    
 **Step 3:** Save results from "Tools" window to temp2.txt file  
 **Step 4:** Run PI, point to temp2.txt file using dedicated field  
-**Step 5:** After you have picked all desired mods, click "Apply-SortingOrder"
+**Step 5:** After you have picked all desired mods, click "Set-InstallSequence" and then click "Apply-SortingOrder" button
 
