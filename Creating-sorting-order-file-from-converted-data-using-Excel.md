@@ -65,15 +65,15 @@ Example for RR mod before conversion:
 
 Example for RR after conversion:  
 ```
-| ModID               | CN  | CN | CN  | CN | CN | CN |
-|---------------------|-----|----|-----|----|----|----|
-| RR                  | 0   | 1  | 3   | 4  | 6  | 7  |
-| WSR                 | 100 |    |     |    |    |    |
-| .                   | .   |    |     |    |    |    |
-| .                   | .   |    |     |    |    |    |
-| .                   | .   |    |     |    |    |    |
-| RelieveWizardSlayer | *   |    |     |    |    |    |
-| RR                  | 9   | 10 | 999 |    |    |    |
+| ModID               | CN | CN | CN  | CN | CN | CN |
+|---------------------|----|----|-----|----|----|----|
+| RR                  | 0  | 1  | 3   | 4  | 6  | 7  |
+| WSR                 | *  |    |     |    |    |    |
+| .                   | .  |    |     |    |    |    |
+| .                   | .  |    |     |    |    |    |
+| .                   | .  |    |     |    |    |    |
+| RelieveWizardSlayer | *  |    |     |    |    |    |
+| RR                  | 9  | 10 | 999 |    |    |    |
 ```
 
 **Step 3:** when you are done with all rows, simply save the file as SortingOrder.csv without header  
