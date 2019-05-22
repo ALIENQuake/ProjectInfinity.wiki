@@ -78,6 +78,6 @@ Example for RR after conversion:
 
 **Step 3:** when you are done with all rows, simply save the file as SortingOrder.csv without header  
 **Step 4:** run PI, point to SortingOrder.csv file using dedicated field  
-**Step 5:** after you have picked all desired mods, click "Apply-SortingOrder"  
+**Step 5:** after you have picked all desired mods, click "Set-InstallSequence" and then click "Apply-SortingOrder" button 
 
 All mods should be now sorted according to list.
