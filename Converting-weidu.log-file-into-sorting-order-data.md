@@ -1,4 +1,4 @@
-**Step 1:** Open this regex page: https://regexr.com/4evio  
+**Step 1:** Open this regex page: https://regexr.com/4evli  
 **Step 2:** Paste content of the weidu.log  into "Text" field    
 **Step 3:** Save results from "Tools" window to temp2.txt file  
   
