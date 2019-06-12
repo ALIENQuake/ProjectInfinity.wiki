@@ -10,15 +10,6 @@ mods should be move into one of the groups
 [default]
 DisplayName = Default/Unassigned
 
-[first]
-DisplayName = First
-
-[veryearly]
-DisplayName = Very Early
-
-[early]
-DisplayName = Early
-
 [dlc]
 DisplayName = DLC
 
