@@ -2,10 +2,9 @@
 
 - do not confuse those groups with mod categories
 - by no means they represent correct or perfect install order
+- players can move those groups in order to adjust install order of the mods
 - Default/Unassigned should be generally used for initial mod installation test and after that,  
 mods should be move into one of the groups
-- players can move those groups in order to adjust install order of the mods
-
 ```
 [default]
 DisplayName = Default/Unassigned
