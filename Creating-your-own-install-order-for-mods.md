@@ -11,5 +11,6 @@ Method 2:
 Create so called "Sorting Order" file and use it for "Sorting Order" feature:
 - convert [BWS data](https://github.com/ALIENQuake/ProjectInfinity/wiki/Converting-BWS-data-into-sorting-order-file) into "Sorting Order" file
 - convert [weidu.log file](https://github.com/ALIENQuake/ProjectInfinity/wiki/Converting-weidu.log-file-into-sorting-order-data) into "Sorting Order" file
-- manually creating sorting order file
+- manually creating sorting order file  
+
 Advantages of "Sorting order" feature/file is high immunity to mod changes.
