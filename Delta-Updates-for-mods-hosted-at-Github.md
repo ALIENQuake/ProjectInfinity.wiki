@@ -1,4 +1,4 @@
-### Prerequisite for users in order to check for updates and preform Delta updates
+### Prerequisite for users in order to check and preform updates
 - when you extract the mod archive, make sure that every mod have extra top-level directory
 
 ### How Delta Updates works?
