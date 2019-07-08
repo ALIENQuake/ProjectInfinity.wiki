@@ -1,5 +1,8 @@
-### Prerequisite for users in order to check and preform updates
+### Users: Prerequisite in order to check and preform updates
 - when you extract the mod archive, make sure that every mod have extra top-level directory
+
+### Modders: how to enable:  
+Simply add mod metadata file and fill 'Download = ' keyword with the link to you github repository: https://github.com/ALIENQuake/ProjectInfinity/wiki/Adding-metadata-for-mod
 
 ### How Delta Updates works?
 Delta Updates will only download mod changes, not the whole mod again.  
@@ -18,5 +21,4 @@ files: you either download it correctly or don't download it at all, it's how gi
 - if mod has both releases and prereleases, offer updates for releases only, do not offer the update
   for new prereleases unless there is a global option "Allow for prereleases" enabled
 
-### How to enable:  
-Simply add mod metadata file and fill 'Download = ' keyword with the link to you github repository: https://github.com/ALIENQuake/ProjectInfinity/wiki/Adding-metadata-for-mod
+
