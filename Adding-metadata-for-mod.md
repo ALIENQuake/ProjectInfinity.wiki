@@ -3,7 +3,8 @@ How to add metadata for mod:
 1. Copy and paste everything below then edit accordingly.
 
 ```ini
-# Filename must be the same as tp2 name, placed at the same folder where .tp2 file is present, "UTF8 without BOM" encoding, everything is optional
+# Filename must be the same as tp2 name, placed at the same folder where .tp2 file is present,
+# "UTF8 without BOM" encoding, everything is optional
 
 # ini section header is required to avoid false detection
 [Metadata]
