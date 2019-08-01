@@ -34,9 +34,6 @@ DisplayName = NPC
 [npc-related]
 DisplayName = NPC Related
 
-[eet-end]
-DisplayName = Enhanced Edition Trilogy End
-
 [items]
 DisplayName = Items
 
