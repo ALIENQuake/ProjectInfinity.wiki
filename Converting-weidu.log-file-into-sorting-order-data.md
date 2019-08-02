@@ -1,3 +1,8 @@
+## Prerequisites
+ - weidu.log file
+ - optional: Excel-like application
+
+## Instruction
 **Step 1:** Open this regex page: https://regexr.com/4evlr  
 **Step 2:** Paste content of the weidu.log  into "Text" field    
 **Step 3:** Save results from "Tools" window to temp2.txt file  
