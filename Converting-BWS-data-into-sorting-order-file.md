@@ -1,6 +1,5 @@
 ### BG1EE
-**Step 1:** Open this regex page: (https://regexr.com/480d2), paste content of this [file] 
- (https://raw.githubusercontent.com/BigWorldSetup/BigWorldSetup/master/App/Config/BG1EE/InstallOrder.ini) into "Text" field  
+**Step 1:** Open this regex page: (https://regexr.com/480d2), paste content of this [file](https://raw.githubusercontent.com/BigWorldSetup/BigWorldSetup/master/App/Config/BG1EE/InstallOrder.ini) into "Text" field  
 **Step 2:** Copy and save results from "Tools" window to BG1EE-temp1.txt  
 **Step 3:** Next, open this regex page: (https://regexr.com/480el), paste content from BG1EE-temp1.txt into "Text" field  
 **Step 4:** Copy and save results from "Tools" window to BG1EE-temp2.txt  
