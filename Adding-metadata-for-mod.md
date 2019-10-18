@@ -18,11 +18,14 @@ Author = AL|EN
 # Short description of the mod, main goals, features etc
 Description = This mod is a guide how to use optional 'Project Infinity' features.
 
-# Web address of mod Homepage
-Homepage = http://www.example.com
+# Web address of mod readme file (filename is case-sensitive!)
+Readme = https://example.com/ModName-Readme.html, https://example.com/ModName-Readme-%LANGUAGE%.html
 
 #  Web address of mod dedicated forum or forum thread 
-Forum = http://www.example.com/forums/categories/...
+Forum = http://www.example.com/forums/categories/forum thread
+
+# Web address of mod personal Homepage, no need to duplicate with mod dedicated forum
+# Homepage = http://www.example.com
 
 # if you use Github.com, simply use https://github.com/AccountOrOrgName/RepositoryName
 # read more about Delta Updates https://github.com/ALIENQuake/ProjectInfinity/wiki/Delta-Updates-for-mods-hosted-at-Github
