@@ -22,10 +22,10 @@ Description = This mod is a guide how to use optional 'Project Infinity' feature
 Readme = https://example.com/ModName-Readme.html, https://example.com/ModName-Readme-%LANGUAGE%.html
 
 #  Web address of mod dedicated forum or forum thread 
-Forum = http://www.example.com/forums/categories/forum thread
+Forum = https://www.example.com/forums/categories/forum thread
 
 # Web address of mod personal Homepage, no need to duplicate with mod dedicated forum
-# Homepage = http://www.example.com
+# Homepage = https://www.example.com
 
 # if you use Github.com, simply use https://github.com/AccountOrOrgName/RepositoryName
 # read more about Delta Updates https://github.com/ALIENQuake/ProjectInfinity/wiki/Delta-Updates-for-mods-hosted-at-Github
