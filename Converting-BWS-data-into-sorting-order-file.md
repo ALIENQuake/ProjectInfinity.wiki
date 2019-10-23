@@ -24,7 +24,7 @@ Skip next steps from current page, open ["Creating sorting order file from conve
 **Step 7:** After you have picked all desired mods, click "Set-InstallSequence" and then click "Apply-SortingOrder" button
 
 ### EET
-**Step 1:** Open this [file](https://raw.githubusercontent.com/BigWorldSetup/BigWorldSetup/master/App/Config/BG2EE/InstallOrder.ini), copy content, remove those lines, save all rest to EET-temp0.txt 
+**Step 1:** Open this [file](https://raw.githubusercontent.com/BigWorldSetup/BigWorldSetup/master/App/Config/BG2EE/InstallOrder.ini), copy content, remove only those lines, save all rest to EET-temp0.txt 
 ```
 SUB;bg2eetp;0;00;1111;
 SUB;bg2eetp;0?1_1;00;1111;
