@@ -14,7 +14,7 @@ Ascension:5:Tougher Yaga-Shura
 Ascension:101:Ascension Portraits - Bodhi
 Ascension:102:Ascension Portraits - Balthazar by Cuv ( Alternate Design 
 ```
-from the documentation of those two mods, you will be aware that "Ascension" needs to be installed before "Sir Ajantis NPC for BGII" mod. Previously, you would have to manually copy/paste/move all "Ascension" lines before "Sir Ajantis NPC for BGII" lines. In order to avoid such manual work, you can create an "SortingOrder.ini" file which contain tp2 names of the mods:
+from the documentation of those two mods, you will be aware that "Ascension" needs to be installed before "Sir Ajantis NPC for BGII" mod. Previously, you would have to manually copy/paste/move all "Ascension" lines before "Sir Ajantis NPC for BGII" lines. In order to avoid such manual work, you can create an "SortingOrder.csv" file which contain tp2 names of the mods:
 ```
 Ascension * // all components of Ascension
 ajantisbg2 * // all components of Sir Ajantis NPC for BGII
