@@ -1,4 +1,4 @@
-First of all, it's not 'install order' in the sense of 'weidu.log'. This feature will only sort all mods and components which was already selected by the user. **It doesn't add any mods/components to the installation sequence.** I suggest using an Excel-like application in order to create a sorting order file. You can quickly get familiar with the concept by using mods that have more than one component.
+First of all, it's not 'install order' in the sense of 'weidu.log'. This feature will only sort all mods and components which were already selected by the user. **It doesn't add any mods/components to the installation sequence.** I suggest using an Excel-like application in order to create a sorting order file. You can quickly get familiar with the concept by using mods that have more than one component.
 
 Example user case:  
 Suppose that you selected two mods: Sir Ajantis NPC for BGII and Ascension, "Project Infinity" will generate installation sequence like this:
