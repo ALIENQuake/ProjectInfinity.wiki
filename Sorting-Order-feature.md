@@ -32,7 +32,7 @@ Ascension:102:Ascension Portraits - Balthazar by Cuv ( Alternate Design )
 ajantisbg2:0:Sir Ajantis NPC for BGII
 ajantisbg2:1:Install the unique BG(II):EE BAM for Ajantis Family Shield
 ```
-The * character means "sort all selected component of the mod" but **please remember that this feature will never add or remove mods which you didn't select previously.** Additionally, all component from mods which aren't defined inside "sorting order" file will be placed at the end of the "install sequence" for manual adjusting.  
+The * character means "sort all selected component of the mod" but **please remember that this feature will never add or remove mods which you didn't select previously.** Additionally, all component from mods which aren't defined inside sorting order file will be placed at the end of the "install sequence" for manual adjusting.  
   
 You can even exclude single component, example:
 ```
