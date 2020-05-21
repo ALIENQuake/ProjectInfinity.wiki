@@ -3,6 +3,7 @@ How to add metadata for the mod:
 1. Copy and paste everything below then edit accordingly.
 
 ```ini
+# Never copy this from other mod, always use https://github.com/ALIENQuake/ProjectInfinity/wiki/Adding-metadata-for-mod
 # Filename must be the same as tp2 basename, placed at the same folder where
 # .tp2 file is located, use "UTF8 without BOM" encoding, everything is optional
 
