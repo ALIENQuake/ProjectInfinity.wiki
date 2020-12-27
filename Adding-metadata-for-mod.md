@@ -10,10 +10,10 @@ How to add metadata for the mod:
 # ini section header is required to avoid false detection
 [Metadata]
 
-# Full name of the mod, without the version number
+# Full name of the mod, without the version number, without the list of supported games
 Name = Mod Example - Optional Features
 
-# Author name or nick, don't use email address
+# Author name or nick, don't use an email address
 Author = AL|EN
 
 # Short description of the mod, main goals, features etc
@@ -22,7 +22,7 @@ Description = This mod is a guide on how to use optional 'Project Infinity' feat
 # Web address of mod readme file (filename is case-sensitive!) You can link to txt, md, html, pdf etc.
 Readme = https://example.com/ModName-Readme.html, https://example.com/ModName-Readme-%LANGUAGE%.html
 
-#  Web address of mod dedicated forum or forum thread 
+# Web address of mod dedicated forum or forum thread 
 Forum = https://www.example.com/forums/categories/forum thread
 
 # Web address of mod personal Homepage, no need to duplicate with a mod dedicated forum
