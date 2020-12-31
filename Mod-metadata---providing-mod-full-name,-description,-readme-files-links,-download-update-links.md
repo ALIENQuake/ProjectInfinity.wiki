@@ -1,5 +1,5 @@
 How to add metadata for the mod:  
-1. Inside the same folder where you .tp2 file is located, create a file called: TheNameOfYouTp2File.ini, use "UTF8 without BOM" encoding.
+1. Inside the same folder where the *.tp2 file is located create a file called: TheNameOfYouTp2File.ini, use "UTF8 without BOM" encoding.
 1. Copy and paste everything below then edit accordingly.
 
 ```ini
