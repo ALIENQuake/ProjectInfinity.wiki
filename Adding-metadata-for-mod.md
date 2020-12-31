@@ -34,7 +34,7 @@ Download = https://github.com/AccountOrOrgName/ModExample-OptionalFeatures
 
 ```
 Example presentation:  
-![](https://i.imgur.com/kvh9LRg.png)
+![](https://i.imgur.com/rQNvqAF.png)
 
 Real mod examples:  
 https://github.com/InfinityMods/LongerRoadEE/blob/master/LongerRoadEE/LongerRoadEE.ini
