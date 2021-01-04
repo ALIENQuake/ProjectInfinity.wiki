@@ -1,12 +1,12 @@
-### Users: Prerequisite in order to check and preform updates
-- when you extract the mod archive, make sure that every mod have extra top-level directory
+### Users: Prerequisite in order to check and perform updates
+- when you extract the mod archive, make sure that every mod have an extra top-level directory
 
 ### Modders: how to enable:  
-Simply add mod metadata file and fill 'Download = ' keyword with the link to you github repository: https://github.com/ALIENQuake/ProjectInfinity/wiki/Adding-metadata-for-mod
+Simply add mod metadata file and fill the 'Download = ' keyword with the link to your GitHub repository: https://github.com/ALIENQuake/ProjectInfinity/wiki/Adding-metadata-for-you-mod
 
 ### How Delta Updates works?
 Delta Updates will only download mod changes, not the whole mod again.  
-Because it's github-based, it offers stability and consistency. It's impossible to download partial  
+Because it's GitHub-based, it offers stability and consistency. It's impossible to download partial  
 files: you either download it correctly or don't download it at all, it's how git itself works internally.  
   
 ### How the update from supported websites is preformed:  
