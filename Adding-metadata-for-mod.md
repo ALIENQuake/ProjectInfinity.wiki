@@ -28,10 +28,17 @@ Forum = https://www.example.com/forums/categories/forum thread
 # Web address of mod personal Homepage, no need to duplicate with a mod dedicated forum
 # Homepage = https://www.example.com
 
-# if you use Github.com, simply use https://github.com/AccountOrOrgName/RepositoryName
+# if you use GitHub.com, simply use https://github.com/AccountOrOrgName/RepositoryName
 # read more about Delta Updates https://github.com/ALIENQuake/ProjectInfinity/wiki/Delta-Updates-for-mods-hosted-at-Github
 Download = https://github.com/AccountOrOrgName/ModExample-OptionalFeatures
 
+# Dynamic Install Order, use mod ID as tp2 name without file extension and `setup-` prefix
+
+# This mod must be installed *before* the mods listed after the keyword
+Before = EET_end
+
+# This mod must be installed *after* the mods listed after the keyword
+After = EET
 ```
 Example presentation:  
 ![](https://i.imgur.com/rQNvqAF.png)
