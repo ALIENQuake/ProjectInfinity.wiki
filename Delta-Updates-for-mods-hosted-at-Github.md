@@ -8,7 +8,9 @@ Simply add mod metadata file and fill the 'Download = ' keyword with the link to
 
 **If you do not use releases, everything below doesn't apply to you but you are encouraged to read this anyway.**
 
-In order to not break things, simply follow the usual Git + GitHub workflow:
+If the mod is hosted on GitHub and you use releases to ship new versions, there are some things you must not do because bad things will happen.
+
+**In order to not break things, simply follow the usual Git + GitHub workflow:**
 
 1. Update tp2 VERSION keyword, update readme with version, and changelog
 1. Create final local commit with all 'ready-to-go' changes
@@ -22,6 +24,12 @@ In order to not break things, simply follow the usual Git + GitHub workflow:
 - replace mod packages with new ones that contain changes
 
 If you have done ANY modification to the local files, especially if you discover mistakes, you must repeat all of the steps above.
+
+Helpful tools:
+
+There are new tools that will ensure that not only will save you time but ensure you will follow this workflow every time and save you from trivial mistakes.
+
+[Mod Release](https://forums.beamdog.com/discussion/74811/modrelease-create-new-github-release-from-commandline/p1) - among other things, it prevents creating "2.0.0" release when your mod version is "1.8.0", prevents creating a new release if there are uncommitted file modifications and prevent creating a new release if the same release already exists.
 
 ### How Delta Updates works?
 Delta Updates will only download mod changes, not the whole mod again.  
