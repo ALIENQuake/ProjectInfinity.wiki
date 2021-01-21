@@ -6,7 +6,10 @@ Simply add mod metadata file and fill the 'Download = ' keyword with the link to
 
 ### Modders: what is accepted workflow
 
-**If you do not use releases, everything below doesn't apply to you but you are encouraged to read this anyway.**
+**If you do not use releases, everything below doesn't apply to you but you are encouraged to read this anyway.**  
+
+_tl;dr_
+_If you use GitHub releases to ship new versions, after creating a release do not edit it in any way. Yes, that includes manually replacing mod packages or manipulating tags. You can change the title and description._
 
 If the mod is hosted on GitHub and you use releases to ship new versions, there are some things you must not do because bad things will happen.
 
