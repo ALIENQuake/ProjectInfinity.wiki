@@ -15,21 +15,23 @@ If the mod is hosted on GitHub and you use releases to ship new versions, there 
 1. Update tp2 VERSION keyword, update readme with version, and changelog
 1. Create final local commit with all 'ready-to-go' changes
 1. Push local commits into a remote repository
-1. Optionally, create mod packages which you will later add to the release or use automated tools
+1. Optionally, create mod packages that you will later add to the release or use automated tools
 1. Create release via the GitHub web interface (or via tools) with the same tag as VERSION
 
-**This is the end of the road. After publishing release, you cannot:**
-- add other tags to the same release
-- remove or replace existing tags
-- replace mod packages with new ones that contain changes
+This is the end of the road. After publishing release, **you cannot:**
+* add other tags to the same release
+* remove or replace existing tags
+* replace mod packages with new ones that contain changes
 
-If you have done ANY modification to the local files, especially if you discover mistakes, you must repeat all of the steps above.
+If you have done ANY modification to the local files, especially if you discover mistakes, **you must repeat all of the steps above**.
 
 Helpful tools:
 
 There are new tools that will ensure that not only will save you time but ensure you will follow this workflow every time and save you from trivial mistakes.
 
 [Mod Release](https://forums.beamdog.com/discussion/74811/modrelease-create-new-github-release-from-commandline/p1) - among other things, it prevents creating "2.0.0" release when your mod version is "1.8.0", prevents creating a new release if there are uncommitted file modifications and prevent creating a new release if the same release already exists.
+
+[Infinity Auto Packager](https://www.gibberlings3.net/forums/topic/31131-infinity-auto-packager-automatically-generate-mod-packages-when-you-publish-a-release/) - among other things, it prevents creating mod packages that might contain locally uncommitted changes
 
 ### How Delta Updates works?
 Delta Updates will only download mod changes, not the whole mod again.  
