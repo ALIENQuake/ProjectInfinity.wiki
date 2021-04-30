@@ -1,3 +1,7 @@
+Tools for creation IEMOD packages:  
+1. [Infinity Auto Packager](https://www.gibberlings3.net/forums/topic/31131-infinity-auto-packager-automatically-generate-mod-packages-when-you-publish-a-release/) - automatically generate mod packages when you publish a release
+2. For mods that are not hosted at GitHub, local version of Infinity Auto Packager can be requested.
+
 Version 0.11.0
 
 The IEMOD format is intended to be a platform-independent distribution format for modifications for games using the Infinity Engine.
