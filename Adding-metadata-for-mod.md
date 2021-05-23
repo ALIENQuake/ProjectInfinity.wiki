@@ -32,6 +32,9 @@ Forum = https://www.example.com/forums/categories/forum thread
 # read more about Delta Updates https://github.com/ALIENQuake/ProjectInfinity/wiki/Delta-Updates-for-mods-hosted-at-Github
 Download = https://github.com/AccountOrOrgName/ModExample-OptionalFeatures
 
+# Type of LABELs used by the mod, read more here https://www.gibberlings3.net/forums/topic/32516-tutorial-what-is-label
+LabelType = GloballyUnique
+
 # Dynamic Install Order, use mod ID as tp2 name without file extension and `setup-` prefix
 
 # This mod must be installed *before* the mods listed after the keyword
