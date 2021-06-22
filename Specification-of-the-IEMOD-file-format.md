@@ -118,13 +118,17 @@ bgmain.exe
 bgmain2.exe
 charview.exe
 chitin.key
+decrypt.dll
 dialog.tlk
 dialogf.tlk
+engine.lua
 icewind.exe
 icewind.ini
+Icewind2.ini
 icewind2.exe
 idmain.exe
 iwd2.exe
+SiegeOfDragonspear.exe
 torment.exe
 torment.ini
 weidu.log
