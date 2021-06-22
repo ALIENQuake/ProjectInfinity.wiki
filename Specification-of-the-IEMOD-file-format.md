@@ -136,7 +136,8 @@ weidu.conf
 __macosx/
 $RECYCLE.BIN/
 backup/
-.* # all files starting with dot
+# all files starting with dot
+.*
 *.bak
 *.iemod
 *.temp
