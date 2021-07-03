@@ -37,10 +37,10 @@ LabelType = GloballyUnique
 
 # Dynamic Install Order, use mod ID as tp2 name without file extension and `setup-` prefix
 
-# This mod must be installed *before* those listed below:
+# This mod must be installed *before* those ModID listed below:
 Before = EET_end
 
-# This mod must be installed *after* those listed below:
+# This mod must be installed *after* those ModID listed below:
 After = EET
 ```
 Example presentation:  
