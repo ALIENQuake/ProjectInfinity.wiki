@@ -19,7 +19,7 @@ Author = AL|EN
 # Short description of the mod, main goals, features etc
 Description = This mod is a guide on how to use optional 'Project Infinity' features.
 
-# Web address of mod readme file (filename is case-sensitive!) You can link to txt, md, html, pdf etc.
+# Web address of mod readme file (filename is case-sensitive!), comma-separated list. You can link to txt, md, html, pdf etc.
 Readme = https://example.com/ModName-Readme.html, https://example.com/ModName-Readme-%LANGUAGE%.html
 
 # Web address of mod dedicated forum or forum thread 
@@ -37,11 +37,11 @@ LabelType = GloballyUnique
 
 # Dynamic Install Order, use mod ID as tp2 name without file extension and `setup-` prefix
 
-# This mod must be installed *before* those ModID listed below:
-Before = EET_end
+# This mod must be installed *before* those ModID listed below, comma-separated list:
+Before = ModX, EET_end
 
-# This mod must be installed *after* those ModID listed below:
-After = EET
+# This mod must be installed *after* those ModID listed below, comma-separated list:
+After = EET, ModY
 ```
 Example presentation:  
 ![](https://i.imgur.com/rQNvqAF.png)
