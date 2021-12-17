@@ -47,4 +47,4 @@ Example presentation:
 ![](https://i.imgur.com/rQNvqAF.png)
 
 Real mod examples:  
-https://github.com/InfinityMods/LongerRoadEE/blob/master/LongerRoadEE/LongerRoadEE.ini
+https://github.com/InfinityMods/LongerRoadEE/blob/master/LongerRoad/LongerRoad.ini
