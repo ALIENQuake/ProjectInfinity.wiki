@@ -23,7 +23,7 @@ Description = This mod is a guide on how to use optional 'Project Infinity' feat
 Readme = https://example.com/ModName-Readme.html, https://example.com/ModName-Readme-%LANGUAGE%.html
 
 # Web address of mod dedicated forum or forum thread 
-Forum = https://www.example.com/forums/categories/forum thread
+Forum = https://www.example.com/forums/categories/forum-thread
 
 # Web address of mod personal Homepage, no need to duplicate with a mod dedicated forum
 # Homepage = https://www.example.com
