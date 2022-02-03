@@ -44,7 +44,7 @@ files: you either download it correctly or don't download it at all, it's how gi
 ### How the update from supported websites is performed:  
 - the update process doesn't modify mods inside the game directory, only the directory where the user has extracted it
 - update process can be only initiated by the user himself, in order to not break the desired install state
-- user-created files inside the mod folder are untouched
+- custom user-created files inside the mod folder will be removed
 
 ### Which update channels would be offered for players:  
 - if the mod doesn't have any releases or prerelease, offer updates for each new commit
