@@ -2,7 +2,7 @@
 - when you extract the mod archive, make sure that every mod have an extra top-level directory
 
 ### Modders: how to enable:  
-Simply add mod metadata file and fill the 'Download = ' keyword with the link to your GitHub repository: https://github.com/ALIENQuake/ProjectInfinity/wiki/Adding-metadata-for-you-mod
+Simply add mod metadata file and fill the 'Download = ' keyword with the link to your GitHub repository: https://github.com/ALIENQuake/ProjectInfinity/wiki/Adding-metadata-for-mod
 
 ### Modders: what is accepted workflow
 
