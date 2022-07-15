@@ -26,7 +26,7 @@ This is the end of the road. After publishing release, **you cannot:**
 * remove or replace existing tags
 * replace mod packages with new ones that contain changes
 
-If you have done ANY modification to the local files, especially if you discover mistakes, **you must repeat all of the steps above**.
+If you have done ANY modification to the local files, especially if you discover mistakes, **you must repeat all of the 'usual Git + GitHub workflow' steps above**.
 
 Helpful tools:
 
