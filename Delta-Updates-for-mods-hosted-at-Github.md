@@ -48,9 +48,8 @@ files: you either download it correctly or don't download it at all, it's how gi
 
 ### Which update channels would be offered for players:  
 - if the mod doesn't have any releases or prerelease, offer updates for each new commit
-- if the mod has even one release, offer to update only if there is a new release
-- if the mod has only prereleases, offer updates for new prerelease
-- if the mod has both releases and prereleases, offer updates for releases only, do not offer the update
-  for new prereleases unless there is a global option "Allow for prereleases" enabled
+- if the mod has even one release, offer an update only if a new release was published
+- if the mod has only prereleases, offer an update only if a new prerelease was published
+- if the mod has both releases and prereleases, offer updates for releases only, do not offer the update for new prereleases unless there is a global option "Allow for prereleases" enabled
 
 
