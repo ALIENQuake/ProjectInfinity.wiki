@@ -18,8 +18,8 @@ If the mod is hosted on GitHub and you use releases to ship new versions, there 
 1. Update tp2 VERSION keyword, update readme with version, and changelog
 1. Create final local commit with all 'ready-to-go' changes
 1. Push local commits into a remote repository
-1. Optionally, create mod packages that you will later add to the release or use automated tools
-1. Create release via the GitHub web interface (or via tools) with the same tag as VERSION
+1. Optionally, create mod packages that you will later add to the release or use automated tools. Packages can not have different content than the repository itself.
+1. Create a release via the GitHub web interface (or via tools) with the same tag as VERSION
 
 This is the end of the road. After publishing release, **you cannot:**
 * add other tags to the same release
