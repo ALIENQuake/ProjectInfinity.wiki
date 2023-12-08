@@ -24,7 +24,7 @@ If the mod is hosted on GitHub and you use releases to ship new versions, there 
 Optionally:
 You create mod packages that you will later add to the release.
 
-ATTENTION: Package content must be the same as the repository contents for the given release tag. Otherwise, the Project Infinity Auto-Update system will reset the mod state to the tag from the latest release.
+ATTENTION: Any actions, either via a customized version of IAP or manually manipulating the final package, that will result in different package content than the repository itself will break the Project Infinity mods Auto-Update feature. Don't do this.
 
 This is the end of the road. After publishing release, **you cannot:**
 * add other tags to the same release
