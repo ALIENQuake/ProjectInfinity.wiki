@@ -13,18 +13,23 @@ _If you use GitHub releases to ship new versions, after creating a release do no
 
 If the mod is hosted on GitHub and you use releases to ship new versions, there are some things you must not do because bad things will happen.
 
-**In order to not break things, simply follow the usual Git + GitHub workflow:**
+**To not break things, follow the usual Git + GitHub workflow:**
 
 1. Update tp2 VERSION keyword, update readme with version, and changelog
 1. Create final local commit with all 'ready-to-go' changes
 1. Push local commits into a remote repository
-1. Optionally, create mod packages that you will later add to the release or use automated tools. Packages can not have different content than the repository itself.
-1. Create a release via the GitHub web interface (or via tools) with the same tag as VERSION
+1. Create a release via the GitHub web interface or via command-line tools with the same tag as VERSION
+1. If you use Infinity Auto Packager, the mod packages will be created automatically and added to the release.
+
+Optionally:
+You create mod packages that you will later add to the release.
+
+ATTENTION: Package content must be the same as the repository contents for the given release tag. Otherwise, the Project Infinity Auto-Update system will reset the mod state to the tag from the latest release.
 
 This is the end of the road. After publishing release, **you cannot:**
 * add other tags to the same release
 * remove or replace existing tags
-* replace mod packages with new ones that contain changes
+* replace mod packages with new ones that contain changes not present in the repository itself
 
 If you have done ANY modification to the local files, especially if you discover mistakes, **you must repeat all of the 'usual Git + GitHub workflow' steps above**.
 
