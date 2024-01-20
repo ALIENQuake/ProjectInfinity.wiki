@@ -10,7 +10,7 @@ How to add metadata for the mod:
 # ini section header is required to avoid false detection
 [Metadata]
 
-# Full name of the mod, without the list of supported games, without the version number
+# Full name of the mod, without the list of supported games, without the version number, without 'Mod'
 Name = Mod Example - Optional Features
 
 # Author name or nick, don't use an email address
