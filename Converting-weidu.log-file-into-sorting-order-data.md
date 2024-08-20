@@ -3,7 +3,7 @@
  - optional: Excel-like application
 
 ## Instruction
-**Step 1:** Open this regex page: https://regexr.com/4evlr  
+**Step 1:** Open this regex page: https://regexr.com/84vjt 
 **Step 2:** Paste the content of the weidu.log file into "Text" field  
 **Step 3:** Save results from the "Tools" window to temp2.txt file  
   
