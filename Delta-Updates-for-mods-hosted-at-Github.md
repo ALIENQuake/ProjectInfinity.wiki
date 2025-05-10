@@ -32,6 +32,7 @@ Optionally:
 You create mod packages that you will later add to the release.
 
 ATTENTION: Any actions, either via a customized version of IAP or manually manipulating the final package, resulting in different package content than the repository itself, will break the Project Infinity mods Auto-Update feature. Don't do this.
+
 Helpful tools:
 
 There are new tools that will ensure that you not only save time but also follow this workflow every time and avoid trivial mistakes.
