@@ -21,11 +21,6 @@ If the mod is hosted on GitHub and you use releases to ship new versions, there 
 1. Create a release via the GitHub web interface or via command-line tools with the same tag as VERSION
 1. If you use Infinity Auto Packager, the mod packages will be created automatically and added to the release.
 
-Optionally:
-You create mod packages that you will later add to the release.
-
-ATTENTION: Any actions, either via a customized version of IAP or manually manipulating the final package, that will result in different package content than the repository itself will break the Project Infinity mods Auto-Update feature. Don't do this.
-
 This is the end of the road. After publishing release, **you cannot:**
 * add other tags to the same release
 * remove or replace existing tags
@@ -33,11 +28,15 @@ This is the end of the road. After publishing release, **you cannot:**
 
 If you have done ANY modification to the local files, especially if you discover mistakes, **you must repeat all of the 'usual Git + GitHub workflow' steps above**.
 
+Optionally:
+You create mod packages that you will later add to the release.
+
+ATTENTION: Any actions, either via a customized version of IAP or manually manipulating the final package, resulting in different package content than the repository itself, will break the Project Infinity mods Auto-Update feature. Don't do this.
 Helpful tools:
 
-There are new tools that will ensure that not only will save you time but ensure you will follow this workflow every time and save you from trivial mistakes.
+There are new tools that will ensure that you not only save time but also follow this workflow every time and avoid trivial mistakes.
 
-[Mod Release](https://forums.beamdog.com/discussion/74811/modrelease-create-new-github-release-from-commandline/p1) - among other things, it prevents creating "2.0.0" release when your mod version is "1.8.0", prevents creating a new release if there are uncommitted file modifications and prevent overwriting release if it already exists.
+[Mod Release](https://forums.beamdog.com/discussion/74811/modrelease-create-new-github-release-from-commandline/p1) - among other things, it prevents creating "2.0.0" release when your mod version is "1.8.0", prevents creating a new release if there are uncommitted file modifications and prevent overwriting the release if it already exists.
 
 [Infinity Auto Packager](https://www.gibberlings3.net/forums/topic/31131-infinity-auto-packager-automatically-generate-mod-packages-when-you-publish-a-release/) - among other things, it prevents creating mod packages that might contain locally uncommitted changes
 
@@ -48,7 +47,7 @@ files: you either download it correctly or don't download it at all, it's how gi
   
 ### How does the update process work?  
 - The update process doesn't modify mods inside the game directory, only the directory where the user has extracted it
-- The update process can be only initiated by the user himself so, as to not break the desired install state
+- The update process can only be initiated by the user himself so, as not to break the desired install state
 - Custom user-created files inside the mod folder will be removed
 
 ### Which update channels would be offered for players?  
